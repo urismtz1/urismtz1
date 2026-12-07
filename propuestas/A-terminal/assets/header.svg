@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290">
+<style>.l{opacity:0;animation:in .01s forwards}@keyframes in{to{opacity:1}}
+.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="900" height="290" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="900" height="40" rx="12" fill="#161b22"/><rect y="28" width="900" height="12" fill="#161b22"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="46" cy="20" r="6" fill="#ffbd2e"/><circle cx="68" cy="20" r="6" fill="#27c93f"/>
+<text x="450" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b949e">urismtz1 — zsh</text>
+<text x="34" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#7ee787" class="l" style="animation-delay:0.5s">$ whoami</text>
+<text x="34" y="102" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#e6edf3" class="l" style="animation-delay:1.4s">urismtz1 · dev de monitoreo de flotas</text>
+<text x="34" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#7ee787" class="l" style="animation-delay:2.3s">$ cat stack.txt</text>
+<text x="34" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#79c0ff" class="l" style="animation-delay:3.2s">PHP · JavaScript · Python · MySQL · Leaflet</text>
+<text x="34" y="174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#7ee787" class="l" style="animation-delay:4.1s">$ ls proyectos/</text>
+<text x="34" y="198" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#e6edf3" class="l" style="animation-delay:5.0s">despacho/  gps/  extensiones-chrome/  skills-claude/</text>
+<text x="34" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#7ee787" class="l" style="animation-delay:5.9s">$ status</text>
+<text x="34" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#f2cc60" class="l" style="animation-delay:6.8s">● en línea — construyendo cosas útiles para la operación</text>
+<rect class="c" x="34" y="256" width="9" height="17" fill="#e6edf3"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+<style>.a{opacity:0;animation:f .9s ease-out forwards}@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}</style>
+<rect width="900" height="200" fill="#ffffff"/>
+<text class="a" x="0" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#0f172a">Hola, soy <tspan fill="#2563eb">urismtz1</tspan></text>
+<text class="a" style="animation-delay:.3s" x="2" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#64748b">Desarrollo software que mantiene las flotas en movimiento.</text>
+<rect class="a" style="animation-delay:.6s" x="2" y="156" width="70" height="4" rx="2" fill="#2563eb"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12233f"/></linearGradient>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1d3358" stroke-width="1"/></pattern>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<style>.p{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 4s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}
+.pulse{animation:pl 2s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pl{from{transform:scale(1);opacity:.7}to{transform:scale(4);opacity:0}}</style>
+<rect width="1000" height="280" rx="14" fill="url(#bg)"/><rect width="1000" height="280" rx="14" fill="url(#g)"/>
+<g fill="#16294a" opacity=".9"><rect x="120" y="40" width="90" height="46" rx="6"/><rect x="560" y="190" width="120" height="50" rx="6"/><rect x="820" y="30" width="100" height="60" rx="6"/></g>
+<circle cx="340" cy="214" r="40" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="4 5"/>
+<path d="M40,252 C150,205 230,268 340,214 S520,150 620,205 S800,255 960,110" fill="none" stroke="url(#r)" stroke-width="4" stroke-linecap="round" class="p"/>
+<g><circle r="6" fill="#22d3ee"/><circle r="6" fill="#22d3ee" class="pulse"/>
+<animateMotion dur="9s" repeatCount="indefinite" begin="1s" path="M40,252 C150,205 230,268 340,214 S520,150 620,205 S800,255 960,110"/></g>
+<text x="48" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#f1f5f9">urismtz1</text>
+<text x="50" y="126" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#7dd3fc">Software para monitoreo y logística de flotas</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#94a3b8"><text x="50" y="152">LAT 19.43 · LON -99.13 · EN LÍNEA</text></g>
+<g transform="translate(48,172)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">
+<rect width="62" height="22" rx="11" fill="#052e1a" stroke="#22c55e"/><text x="31" y="15" text-anchor="middle" fill="#4ade80">● live</text></g>
+</svg>

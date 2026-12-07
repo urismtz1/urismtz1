@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<g transform="translate(12,12)"><rect width="235" height="96" rx="12" fill="#0f1a2e" stroke="#1e3a5f"/>
+<rect width="4" height="96" rx="2" fill="url(#a)"/>
+<text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="#f1f5f9">21</text>
+<text x="24" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">repositorios</text></g>
+<g transform="translate(259,12)"><rect width="235" height="96" rx="12" fill="#0f1a2e" stroke="#1e3a5f"/>
+<rect width="4" height="96" rx="2" fill="url(#a)"/>
+<text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="#f1f5f9">3</text>
+<text x="24" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">plataformas web</text></g>
+<g transform="translate(506,12)"><rect width="235" height="96" rx="12" fill="#0f1a2e" stroke="#1e3a5f"/>
+<rect width="4" height="96" rx="2" fill="url(#a)"/>
+<text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="#f1f5f9">6</text>
+<text x="24" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">extensiones y skills</text></g>
+<g transform="translate(753,12)"><rect width="235" height="96" rx="12" fill="#0f1a2e" stroke="#1e3a5f"/>
+<rect width="4" height="96" rx="2" fill="url(#a)"/>
+<text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="#f1f5f9">3</text>
+<text x="24" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">lenguajes principales</text></g></svg>

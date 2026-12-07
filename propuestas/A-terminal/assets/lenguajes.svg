@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<rect width="900" height="120" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b949e">// lenguajes por volumen de código (21 repos)</text>
+<rect x="24.0" y="46" width="531.8" height="10" rx="3" fill="#8892bf"/>
+<rect x="557.8" y="46" width="176.9" height="10" rx="3" fill="#e34c26"/>
+<rect x="736.8" y="46" width="122.7" height="10" rx="3" fill="#f1e05a"/>
+<rect x="861.4" y="46" width="9.9" height="10" rx="3" fill="#7e57c2"/>
+<rect x="873.4" y="46" width="2.0" height="10" rx="3" fill="#3572A5"/>
+<circle cx="29" cy="78" r="5" fill="#8892bf"/><text x="40" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">PHP 63%</text>
+<circle cx="159" cy="78" r="5" fill="#e34c26"/><text x="170" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML 21%</text>
+<circle cx="289" cy="78" r="5" fill="#f1e05a"/><text x="300" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript 15%</text>
+<circle cx="419" cy="78" r="5" fill="#7e57c2"/><text x="430" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS 1%</text>
+</svg>
